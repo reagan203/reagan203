@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="How I work: tests first, architecture that holds, provable isolation, observable by default, secure by default, docs ship with code">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; } .mono { font-family: 'Cascadia Code', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .num { font-size: 13px; fill: #047857; }
+    .h { font-size: 19px; font-weight: 700; fill: #18181b; letter-spacing: -.3px; }
+    .p { font-size: 14.5px; fill: #52525b; }
+    .fade { opacity: 0; animation: f .6s ease-out forwards; }
+    @keyframes f { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+  </style>
+  <g class="fade" style="animation-delay:0.00s">
+      <rect x="32.0" y="32" width="365.3333333333333" height="116" rx="14" fill="#ffffff" stroke="#e4e4e7"/>
+      <text x="56.0" y="68" class="mono num">01</text>
+      <text x="92.0" y="69" class="sans h">Tests first</text>
+      <text x="56.0" y="104" class="sans p">No production code without a</text>
+      <text x="56.0" y="126" class="sans p">failing test that needs it.</text></g><g class="fade" style="animation-delay:0.08s">
+      <rect x="417.3333333333333" y="32" width="365.3333333333333" height="116" rx="14" fill="#ffffff" stroke="#e4e4e7"/>
+      <text x="441.3333333333333" y="68" class="mono num">02</text>
+      <text x="477.3333333333333" y="69" class="sans h">Architecture that holds</text>
+      <text x="441.3333333333333" y="104" class="sans p">Dependencies point inwards; tests</text>
+      <text x="441.3333333333333" y="126" class="sans p">fail the build when layers cross.</text></g><g class="fade" style="animation-delay:0.16s">
+      <rect x="802.6666666666666" y="32" width="365.3333333333333" height="116" rx="14" fill="#ffffff" stroke="#e4e4e7"/>
+      <text x="826.6666666666666" y="68" class="mono num">03</text>
+      <text x="862.6666666666666" y="69" class="sans h">Provable isolation</text>
+      <text x="826.6666666666666" y="104" class="sans p">Tenant boundaries enforced in code</text>
+      <text x="826.6666666666666" y="126" class="sans p">and proven on every build.</text></g><g class="fade" style="animation-delay:0.24s">
+      <rect x="32.0" y="168" width="365.3333333333333" height="116" rx="14" fill="#ffffff" stroke="#e4e4e7"/>
+      <text x="56.0" y="204" class="mono num">04</text>
+      <text x="92.0" y="205" class="sans h">Observable by default</text>
+      <text x="56.0" y="240" class="sans p">Structured logs, traces and metrics</text>
+      <text x="56.0" y="262" class="sans p">from day one, tenant on every span.</text></g><g class="fade" style="animation-delay:0.32s">
+      <rect x="417.3333333333333" y="168" width="365.3333333333333" height="116" rx="14" fill="#ffffff" stroke="#e4e4e7"/>
+      <text x="441.3333333333333" y="204" class="mono num">05</text>
+      <text x="477.3333333333333" y="205" class="sans h">Secure by default</text>
+      <text x="441.3333333333333" y="240" class="sans p">Sandboxed untrusted code, no secrets</text>
+      <text x="441.3333333333333" y="262" class="sans p">in code, two-person risky actions.</text></g><g class="fade" style="animation-delay:0.40s">
+      <rect x="802.6666666666666" y="168" width="365.3333333333333" height="116" rx="14" fill="#ffffff" stroke="#e4e4e7"/>
+      <text x="826.6666666666666" y="204" class="mono num">06</text>
+      <text x="862.6666666666666" y="205" class="sans h">Docs ship with code</text>
+      <text x="826.6666666666666" y="240" class="sans p">Runbooks and decision records change</text>
+      <text x="826.6666666666666" y="262" class="sans p">in the same commit as behaviour.</text></g>
+</svg>
